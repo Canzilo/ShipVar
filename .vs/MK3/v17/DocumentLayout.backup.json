@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Canzilo\\Desktop\\MK3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C64B048E-D24C-4CD4-AB89-B9BD559BCB97}|MK3\\MK3.vcxproj|C:\\Users\\Canzilo\\Desktop\\MK3\\MK3\\MK3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C64B048E-D24C-4CD4-AB89-B9BD559BCB97}|MK3\\MK3.vcxproj|solutionrelative:MK3\\MK3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MK3.cpp",
+              "DocumentMoniker": "C:\\Users\\Canzilo\\Desktop\\MK3\\MK3\\MK3.cpp",
+              "RelativeDocumentMoniker": "MK3\\MK3.cpp",
+              "ToolTip": "C:\\Users\\Canzilo\\Desktop\\MK3\\MK3\\MK3.cpp*",
+              "RelativeToolTip": "MK3\\MK3.cpp*",
+              "ViewState": "AgIAAJMEAAAAAAAAAAAUwMIEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-19T09:57:19.615Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
